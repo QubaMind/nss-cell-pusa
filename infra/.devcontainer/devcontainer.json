@@ -1,0 +1,19 @@
+{
+  "name": "club3d-platform",
+  "dockerFile": "Dockerfile",
+  "context": "..",
+  "appPort": [
+    "3000",
+    "5000"
+  ],
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "extensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-azuretools.vscode-docker"
+  ],
+  "postCreateCommand": "npm install --legacy-peer-deps",
+  "remoteUser": "vscode"
+}

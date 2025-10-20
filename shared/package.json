@@ -1,0 +1,26 @@
+{
+  "name": "club3d-platform-shared",
+  "version": "1.0.0",
+  "description": "Shared utilities and types for the Club 3D platform.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^4.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/club3d-platform.git"
+  },
+  "keywords": [
+    "club",
+    "management",
+    "3D",
+    "shared"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
